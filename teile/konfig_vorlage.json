@@ -1,0 +1,69 @@
+{
+  "firebase": {
+    "apiKey": "AIzaSyAMi5PCfJ-Fwg20-urkTvpvVkWi7LI0JQo",
+    "databaseURL": "https://interaktive-tafel-default-rtdb.europe-west1.firebasedatabase.app",
+    "projectId": "interaktive-tafel",
+    "appId": "1:761401562204:web:02796fca95e0496c1cc299"
+  },
+  "startsprache": "de",
+  "sprachen": [
+    "de",
+    "en",
+    "ja",
+    "zh",
+    "ko",
+    "es",
+    "fr",
+    "it",
+    "pt",
+    "ru",
+    "ar"
+  ],
+  "startdesign": {
+    "farbschema": "midnight",
+    "modus": "dark"
+  },
+  "barrierefreiheit": {
+    "zoom_per_geste": false,
+    "starker_kontrast": false
+  },
+  "ton": {
+    "an": true,
+    "lautstaerke": 0.8,
+    "klang": "pop"
+  },
+  "leiste": {
+    "ausblenden": [],
+    "reihenfolge": [
+      "nachricht",
+      "pinnwand",
+      "umfrage",
+      "test",
+      "namen",
+      "wortkarten",
+      "zeichnen",
+      "text",
+      "timer",
+      "uhr",
+      "wuerfel",
+      "spiele",
+      "was",
+      "qr"
+    ]
+  },
+  "seitentitel": "Interaktive Tafel",
+  "funktionen": {
+    "ausblenden": []
+  },
+  "datenverwaltung": {
+    "firebase": {
+      "apiKey": "AIzaSyAMi5PCfJ-Fwg20-urkTvpvVkWi7LI0JQo",
+      "databaseURL": "https://interaktive-tafel-default-rtdb.europe-west1.firebasedatabase.app",
+      "projectId": "interaktive-tafel",
+      "appId": "1:761401562204:web:02796fca95e0496c1cc299"
+    },
+    "startsprache": "de"
+  },
+  "_hinweis": "Vorlage mit den AKTUELLEN Werten. Nur die Schlüssel behalten, die geändert werden sollen (alle anderen bleiben, wie sie sind). teile_adresse wird nur bei --bauen gebraucht.",
+  "teile_adresse": "https://deutschtrautmann.github.io/-/teile/"
+}
